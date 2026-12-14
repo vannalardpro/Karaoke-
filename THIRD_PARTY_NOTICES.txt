@@ -1,4 +1,4 @@
-Next Karaoke Native 1.5 includes the following third-party native components:
+Next Karaoke Native 1.5.1 includes the following third-party native components:
 
 - FluidSynth and its native dependencies, distributed under their respective
   upstream licenses. The GNU Lesser General Public License, version 2.1, is

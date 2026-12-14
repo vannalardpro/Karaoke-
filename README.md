@@ -1,6 +1,6 @@
 # Next Karaoke
 
-ไฟล์ติดตั้ง Android (Native FluidSynth v1.5): [NextKaraoke.apk](releases/NextKaraoke.apk) — ติดตั้งเป็นแอปแยกชื่อ **Next Karaoke Native** จึงใช้คู่กับ v1.4 ได้
+ไฟล์ติดตั้ง Android (Native FluidSynth v1.5.1): [NextKaraoke.apk](releases/NextKaraoke.apk) — ติดตั้งเป็นแอปแยกชื่อ **Next Karaoke Native** จึงใช้คู่กับ v1.4 ได้
 
 รองรับไฟล์ NCN (`.mid` + `.lyr` + `.cur`), Karaoke MIDI (`.kar`) และ SoundFont (`.sf2`) โดยใช้ Native FluidSynth สำหรับเล่นเสียงจาก SoundFont.
 
