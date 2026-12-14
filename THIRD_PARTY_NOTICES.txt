@@ -1,0 +1,22 @@
+Next Karaoke Native 1.5 includes the following third-party native components:
+
+- FluidSynth and its native dependencies, distributed under their respective
+  upstream licenses. The GNU Lesser General Public License, version 2.1, is
+  included in licenses/FLUIDSYNTH-LGPL-2.1.txt.
+- The fluidsynth-kmp JNI wrapper (Apache License 2.0). The license is included
+  in licenses/FLUIDSYNTH-KMP-APACHE-2.0.txt.
+- Oboe (Apache License 2.0), Android libc++ (Apache License 2.0 with LLVM
+  exceptions), GLib, libinstpatch, libsndfile, FLAC, Ogg, Opus, PCRE, and
+  Vorbis. Each component remains subject to its own upstream license.
+
+The JNI wrapper artifact is dev.kotlinds:fluidsynth-kmp-android:1.1.1-16kb
+(SHA-256 bd7251022df7355ada6822a13ab8ece3d1904d6878dd0c6edd0669cf46ae5324).
+Its source project is https://github.com/kotlinds/fluidsynth-kmp. The native
+FluidSynth source is available at https://github.com/FluidSynth/fluidsynth.
+Other bundled library sources and license details are available from their
+upstream projects: https://github.com/google/oboe,
+https://gitlab.gnome.org/GNOME/glib, https://github.com/swami/libinstpatch,
+https://github.com/libsndfile/libsndfile, and https://github.com/xiph.
+
+The application does not include or redistribute any user-provided SoundFont
+files.
